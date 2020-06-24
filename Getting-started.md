@@ -1,5 +1,7 @@
 # Getting started
 
+1. First of all we should create database to store platform data.
+
 ```sql
 CREATE ROLE whirl WITH LOGIN PASSWORD 'password';
 CREATE DATABASE whirl OWNER whirl;
